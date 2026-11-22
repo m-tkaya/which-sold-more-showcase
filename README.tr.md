@@ -1,12 +1,7 @@
 # Which Sold More? — Tam Yığın Ürün Satış Tahmin Oyunu
 
-[![Canlı Oyna](https://img.shields.io/badge/Canlı%20Oyna-which--sold--more.vercel.app-10b981?style=flat-square&logo=vercel&logoColor=white)](https://which-sold-more.vercel.app)
-[![Durum](https://img.shields.io/badge/Durum-Kapalı%20Kaynak%20Vitrin-d4af37?style=flat-square)](#kapalı-kaynak-notu)
-[![React](https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=black)](https://react.dev/)
-[![Vite](https://img.shields.io/badge/Vite-8-646CFF?style=flat-square&logo=vite&logoColor=white)](https://vite.dev/)
-[![Node.js](https://img.shields.io/badge/Node.js-Express%205-339933?style=flat-square&logo=nodedotjs&logoColor=white)](https://expressjs.com/)
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-İşlemsel%20Skor%20Tablosu-4169E1?style=flat-square&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
-[![Supabase](https://img.shields.io/badge/Supabase-Kimlik%20Doğrulama-3ECF8E?style=flat-square&logo=supabase&logoColor=black)](https://supabase.com/)
+[![Canlı Oyna](https://img.shields.io/badge/Canlı%20Oyna-whichsoldmore.com-10b981?style=flat-square&logo=googlechrome&logoColor=white)](https://whichsoldmore.com)
+[![Durum](https://img.shields.io/badge/Durum-Kapalı%20Kaynak%20Vitrin-334155?style=flat-square)](#kapalı-kaynak-notu)
 
 [🇬🇧 English](README.md) · [🇹🇷 Türkçe](README.tr.md)
 
@@ -14,7 +9,7 @@
 
 ## Genel Bakış
 
-**Which Sold More?**, **[which-sold-more.vercel.app](https://which-sold-more.vercel.app)** adresinde canlı olarak oynanabilen hızlı tempolu bir **Daha Yüksek / Daha Düşük (Higher / Lower)** satış tahmin oyunudur. Oyuncular gerçek ürün satış verilerini karşılaştırarak kesintisiz tahmin serisi yakalamaya çalışırken, sunucu taraflı Express 5 mimarisi kart avcılığına ve skor manipülasyonuna karşı koruma sağlar.
+**Which Sold More?**, **[whichsoldmore.com](https://whichsoldmore.com)** adresinde canlı olarak oynanabilen hızlı tempolu bir **Daha Yüksek / Daha Düşük (Higher / Lower)** satış tahmin oyunudur. Oyuncular gerçek ürün satış verilerini karşılaştırarak kesintisiz tahmin serisi yakalamaya çalışırken, sunucu taraflı Express 5 mimarisi kart avcılığına ve skor manipülasyonuna karşı koruma sağlar.
 
 > Bu depo **herkese açık mimari ve ürün vitrinidir**. Kaynak kodlar ve canlı veritabanı bağlantı bilgileri gizlilik gereği private repoda tutulmaktadır.
 
@@ -72,7 +67,7 @@ flowchart LR
 
 ## Canlı Oyun & İnceleme
 
-- **Canlı Oyna:** [https://which-sold-more.vercel.app](https://which-sold-more.vercel.app)
+- **Canlı Oyna:** [https://whichsoldmore.com](https://whichsoldmore.com)
 - **Teknik İnceleme:** React arayüz yapısı, anti-cheat oturum yönetimi ve PostgreSQL şeması teknik görüşmelerde canlı olarak incelenebilir.
 
 ---
